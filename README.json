@@ -65,7 +65,7 @@
                     "open_issues": 9,
                     "owner": "jbouny",
                     "repo": "ocean",
-                    "stars": 807,
+                    "stars": 808,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:08:21.873Z"
@@ -188,7 +188,7 @@
                 "open_issues": 53,
                 "owner": "KhronosGroup",
                 "repo": "KTX-Software",
-                "stars": 1415,
+                "stars": 1417,
                 "topics": [
                   "ktx",
                   "ktx-library",
@@ -250,11 +250,11 @@
                 "id": 1301140808,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T10:52:50Z",
-                "open_issues": 127,
+                "last_commit": "2026-11-29T02:55:01Z",
+                "open_issues": 128,
                 "owner": "img2threejs",
                 "repo": "img2threejs",
-                "stars": 22063,
+                "stars": 22116,
                 "topics": [
                   "3d",
                   "ai-agents",
@@ -365,7 +365,7 @@
                     "open_issues": 69,
                     "owner": "patriciogonzalezvivo",
                     "repo": "glslViewer",
-                    "stars": 5364,
+                    "stars": 5365,
                     "topics": [
                       "c",
                       "c-plus-plus",
@@ -424,7 +424,7 @@
                 "open_issues": 27,
                 "owner": "patriciogonzalezvivo",
                 "repo": "lygia",
-                "stars": 3531,
+                "stars": 3537,
                 "topics": [
                   "cuda",
                   "directx",
@@ -526,10 +526,10 @@
                     "language": "TypeScript",
                     "license": "MIT",
                     "last_commit": "2026-10-21T15:24:39Z",
-                    "open_issues": 29,
+                    "open_issues": 31,
                     "owner": "pmndrs",
                     "repo": "react-three-fiber",
-                    "stars": 34000,
+                    "stars": 34027,
                     "topics": [
                       "3d",
                       "animation",
@@ -557,7 +557,7 @@
                     "open_issues": 153,
                     "owner": "pmndrs",
                     "repo": "drei",
-                    "stars": 10218,
+                    "stars": 10220,
                     "topics": [
                       "helpers",
                       "hooks",
@@ -584,7 +584,7 @@
                     "open_issues": 12,
                     "owner": "pmndrs",
                     "repo": "react-postprocessing",
-                    "stars": 1814,
+                    "stars": 1838,
                     "topics": [
                       "3d",
                       "postprocessing",
@@ -673,7 +673,7 @@
                     "open_issues": 74,
                     "owner": "troisjs",
                     "repo": "trois",
-                    "stars": 4493,
+                    "stars": 4494,
                     "topics": [
                       "3d",
                       "three-js",
@@ -791,11 +791,11 @@
                     "id": 448331182,
                     "language": "Svelte",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T09:08:58Z",
+                    "last_commit": "2026-11-29T04:57:28Z",
                     "open_issues": 67,
                     "owner": "threlte",
                     "repo": "threlte",
-                    "stars": 3367,
+                    "stars": 3368,
                     "topics": [
                       "3d",
                       "hacktoberfest",
@@ -884,10 +884,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-01T21:48:29Z",
-                "open_issues": 117,
+                "open_issues": 120,
                 "owner": "dimforge",
                 "repo": "rapier",
-                "stars": 6139,
+                "stars": 6145,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:08:21.873Z"
@@ -908,7 +908,7 @@
                 "open_issues": 177,
                 "owner": "kripken",
                 "repo": "ammo.js",
-                "stars": 4616,
+                "stars": 4619,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:08:21.873Z"
@@ -929,7 +929,7 @@
                 "open_issues": 63,
                 "owner": "pmndrs",
                 "repo": "cannon-es",
-                "stars": 2095,
+                "stars": 2096,
                 "topics": [
                   "cannonjs",
                   "physics"
@@ -1009,7 +1009,7 @@
                 "open_issues": 50,
                 "owner": "gkjohnson",
                 "repo": "three-bvh-csg",
-                "stars": 968,
+                "stars": 967,
                 "topics": [
                   "3d-printing",
                   "computational-solid-geometry",
@@ -1050,7 +1050,7 @@
                 "open_issues": 106,
                 "owner": "qiao",
                 "repo": "PathFinding.js",
-                "stars": 8732,
+                "stars": 8731,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:08:21.873Z"
@@ -1255,7 +1255,7 @@
             "open_issues": 97,
             "owner": "jbhuang0604",
             "repo": "awesome-computer-vision",
-            "stars": 23672,
+            "stars": 23671,
             "topics": []
           },
           "first_seen": "2026-08-28T23:08:21.873Z"
@@ -1273,10 +1273,10 @@
             "language": "Markdown",
             "license": "MIT",
             "last_commit": "2026-11-28T02:45:02Z",
-            "open_issues": 1,
+            "open_issues": 3,
             "owner": "ellisonleao",
             "repo": "magictools",
-            "stars": 17893,
+            "stars": 17902,
             "topics": [
               "art",
               "awesome",
@@ -1311,10 +1311,10 @@
             "language": "HTML",
             "license": null,
             "last_commit": "2026-07-21T15:01:30Z",
-            "open_issues": 46,
+            "open_issues": 47,
             "owner": "terkelg",
             "repo": "awesome-creative-coding",
-            "stars": 15667,
+            "stars": 15671,
             "topics": [
               "3d-graphics",
               "art",
@@ -1464,8 +1464,8 @@
             "id": 77980522,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-11-15T03:04:53Z",
-            "open_issues": 6,
+            "last_commit": "2026-11-28T22:00:47Z",
+            "open_issues": 3,
             "owner": "sjfricke",
             "repo": "awesome-webgl",
             "stars": 1548,
@@ -1522,7 +1522,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:10:21.007Z",
+    "last_updated": "2026-11-29T21:24:40.023Z",
     "original_repository_info": {
       "archived": false,
       "description": "3️⃣ A curated list of awesome ThreeJS resources",
@@ -1531,7 +1531,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-07-28T12:46:03Z",
-      "open_issues": 71,
+      "open_issues": 75,
       "owner": "AxiomeCG",
       "repo": "awesome-threejs",
       "stars": 1036,
